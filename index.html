@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Laado ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#ffdde1,#ee9ca7);
+    text-align:center;
+    color:#333;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+h1{
+    font-size:3rem;
+    color:#fff;
+}
+
+.subtitle{
+    font-size:1.3rem;
+    color:white;
+}
+
+.gallery{
+    padding:40px 20px;
+}
+
+.card{
+    background:white;
+    max-width:700px;
+    margin:30px auto;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    display:block;
+}
+
+.quote{
+    padding:20px;
+    font-size:1.2rem;
+    font-style:italic;
+}
+
+.message{
+    background:white;
+    margin:40px auto;
+    max-width:850px;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+footer{
+    padding:40px;
+    color:white;
+    font-size:1.2rem;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Background Audio -->
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+<h1>🎂 Happy Birthday Laado 🎂</h1>
+<p class="subtitle">A little surprise made with lots of love ❤️</p>
+</section>
+
+<section class="gallery">
+
+<div class="card">
+<img src="photo1.jpeg">
+<div class="quote">
+"No matter how far the roads go, some bonds always stay close to the heart." ❤️
+</div>
+</div>
+
+<div class="card">
+<img src="photo2.jpeg">
+<div class="quote">
+"You are one of God's most beautiful blessings in my life." 🌸
+</div>
+</div>
+
+<div class="card">
+<img src="photo3.jpeg">
+<div class="quote">
+"Your smile turns ordinary moments into unforgettable memories." ✨
+</div>
+</div>
+
+<div class="card">
+<img src="photo4.jpeg">
+<div class="quote">
+"Life feels lighter, happier, and more beautiful when you're around." 💕
+</div>
+</div>
+
+<div class="card">
+<img src="photo5.jpeg">
+<div class="quote">
+"The best memories are not places or things—they are the people who make us laugh." 🌷
+</div>
+</div>
+
+<div class="card">
+<img src="photo6.jpeg">
+<div class="quote">
+Some people make the world brighter simply by being in it. You are one of them." ☀️
+</div>
+</div>
+
+<div class="card">
+<img src="photo7.jpeg">
+<div class="quote">
+"Every picture tells a story, and every story with you becomes a favorite memory." 📸❤️
+</div>
+</div>
+
+<div class="card">
+<img src="photo8.jpeg">
+<div class="quote">
+"No matter how much time passes, you'll always be someone very special to me." 💖
+</div>
+</div>
+
+<div class="card">
+<img src="photo9.jpeg">
+<div class="quote">
+ "You carry happiness wherever you go, and that's a rare gift." ✨🌸
+</div>
+</div>
+
+<div class="card">
+    <video width="100%" controls autoplay muted>
+        <source src="laado.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="quote">
+        "Behind every beautiful memory of mine, there is a smile of yours somewhere." ❤️🎂
+    </div>
+</div>
+
+</section>
+
+<section class="message">
+<h2>💌 A Message For Laado 💌</h2>
+
+<p>
+31st May is not just another date.
+It is the day the world became a little brighter because you came into it.
+</p>
+
+<p>
+You have a beautiful heart, a lovely smile,
+and a way of making every moment special.
+</p>
+
+<p>
+Whenever life gets busy, remember this:
+</p>
+
+<h2>❤️ Your Daddu Loves You So Much ❤️</h2>
+
+<p>
+More than words can express.
+More than gifts can show.
+More than distance can ever change.
+</p>
+
+<p>
+You are strong.<br>
+You are beautiful.<br>
+You are loved.
+</p>
+
+<h1>✨ YOU ARE THE VIBE ✨</h1>
+
+<p>
+May this year bring you endless happiness,
+success, laughter, adventures and all the love you deserve.
+</p>
+
+<p>
+Happy Birthday, Laado 🎂❤️
+</p>
+
+<p>
+With all my love,<br>
+❤️ Your Daddu
+</p>
+
+</section>
+
+<footer>
+    <p>🎵 Playing soft music for you, Laado 🎵</p>
+    <button onclick="toggleMusic()" id="musicBtn"
+        style="
+            margin-top: 12px;
+            padding: 10px 24px;
+            border: none;
+            border-radius: 50px;
+            background: white;
+            color: #ee9ca7;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        ">
+        ⏸️ Pause Music
+    </button>
+</footer>
+
+<script>
+    const music = document.getElementById('bgMusic');
+    const btn = document.getElementById('musicBtn');
+
+    // Autoplay on first user interaction (browser requirement)
+    document.addEventListener('click', function startMusic() {
+        music.play();
+        document.removeEventListener('click', startMusic);
+    }, { once: true });
+
+    // Also try playing immediately
+    music.play().catch(() => {});
+
+    function toggleMusic() {
+        if (music.paused) {
+            music.play();
+            btn.textContent = '⏸️ Pause Music';
+        } else {
+            music.pause();
+            btn.textContent = '▶️ Play Music';
+        }
+    }
+</script>
+
+</body>
+</html>
